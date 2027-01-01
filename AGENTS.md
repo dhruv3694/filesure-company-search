@@ -1,4 +1,5 @@
 <!-- LOVABLE:BEGIN -->
+
 > [!IMPORTANT]
 > This project is connected to [Lovable](https://lovable.dev). Avoid rewriting
 > published git history — force pushing, or rebasing/amending/squashing commits
@@ -27,4 +28,10 @@ use the editor.
   `LOVABLE_API_KEY`. When Lovable does not provide one, users can bring their
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
+
 <!-- LOVABLE:END -->
+
+## Project architecture
+
+- Use the supported React/TypeScript TanStack Start shell with Vite and Tailwind; keep all company search client-safe with no backend because the assessment contains only 600 static records.
+- Preserve the authoritative CSV byte-for-byte in public/data/companies.csv; isolate parsing in company-data and deterministic ranking/filtering in company-search so all records and search rules remain independently testable.
